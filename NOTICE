@@ -1,0 +1,21 @@
+AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PROVENANCE NOTICE
+Repository : https://github.com/skmainuddin745-spec/Mpro-Acylation-Transition-State
+Author     : SK Mainuddin (sk.mainuddin745@gmail.com)
+Copyright  : (c) 2026 SK Mainuddin. All Rights Reserved.
+Sealed UTC : 2026-12-30T14:40:55Z
+Policy     : Restricted Read-Only Academic Inspection | No Copying, Derivatives, Commercial Use, or AI/ML/TDM Ingestion
+
+================================================================================
+SHA-256 FILE PROVENANCE MANIFEST (11 files)
+================================================================================
+790891020013265cb7711eca91bad3140856fc008b7a4346c7eb13c0342dcdac  .gitignore
+11478d9b1285951435bc493932a1bc965a0a77ae00269bc70242309331836dd1  00_make_index.sh
+617c968b937026d5f900d067796dfce0449086eab04c47278754af948eaef86e  README.md
+d81176858ded673678eb7633b87d756440be2ccc8eb56c144121010f96af9ca5  analyze_ts.py
+366ea34901ea16765cbf7da12783e4cb9614e1665802de8c35002f042be9fd51  approach.mdp
+46c02742a78b8291bb7530efdd928f037f278a6111fa7dee95edc2eff723a60e  check_pose.py
+56db565add9ee44d6edc8d4eb3ed4557cc62a2580e95d8b71a77218c2678af53  env.sh
+21b6050d71c24cadaf9b37bd4eea12809c23e86e501b82a639828b9517b68421  monitor.py
+de5ff01b702ebaf419388fa4e6973c0dc67fd62a2ac0f3fab674e5e36d2d6b99  run_stage0.sh
+5848664eb161ad6291abe83937c9e4be1d4812a81996af0ae8227ee0f12f189b  run_stage1.sh
+2d8c3815f82f69ee25c2d7f5315177a5bdeb2d6dfebee81aa26aefa01ef42a64  scan_cleave.mdp
