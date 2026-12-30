@@ -1,5 +1,7 @@
 # SARS-CoV-2 Mpro Acylation Transition State  -  QM/MM Pipeline
 
+[![Watch QM/MM Video Demo](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20Watch%20QM%2FMM%20Video%20Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=2R5-ACgFZJ8)
+
 > **QM/MM (CP2K + GROMACS) pipeline, in progress, for locating the acylation transition state of SARS-CoV-2 main protease (Mpro, 3CL-pro), with automated geometry gates before each expensive scan.**
 
 ---
